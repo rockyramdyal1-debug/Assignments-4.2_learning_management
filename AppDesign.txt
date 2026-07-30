@@ -1,0 +1,29 @@
+# Program Name
+	- learning management
+
+# Purpose: The app will be designed to allow a user to log in via password to add and delete strudents
+#          That information will be used to determin the student with the highest GPA to be printed ou.
+
+# Language
+	- .Net10, Winfoms
+
+# Design / data type
+	- Users => Teachers info
+	- Students informaation
+	- GPA
+	- Class
+	- Password
+	- User ID
+
+# Preliminary Solution Structure / Work Flow 
+	- POP-Up Window for user to input ID and passwords
+	- Validate data and ensure only login button is visible
+	- Next pop-up windows will display students info assigned to logged in user
+	- Pop-up window to allow for addition and deletion of students
+	- Pop-up window with drop down menu to select class and input gadres
+
+# External Resource
+	- No access to database or server
+
+# Planned Development
+	- 6 - 8 hours
